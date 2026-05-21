@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environments
+.env
+.venv
+venv/
+ENV/
+
+# Data — 대용량 원본 데이터 (Git 제외)
+data/real_raw/
+data/phm_dataset.tar.gz
+data/*.tar.gz
+data/*.zip
+data/*.gz
+
+# Model artifacts — pkl은 Git LFS 또는 별도 배포
+models/real/lgbm_rul_model.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Google Drive sync
+*.gdoc
+*.gsheet
+*.gslides
