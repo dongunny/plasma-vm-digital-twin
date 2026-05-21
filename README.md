@@ -9,6 +9,8 @@
 <img src="https://img.shields.io/badge/PHM_2018-Official_Dataset-005A8C?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge"/>
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dongunny/plasma-vm-digital-twin/blob/main/Plasma_VM_Master_Project.ipynb)
+
 </div>
 
 ---
