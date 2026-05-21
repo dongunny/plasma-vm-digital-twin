@@ -23,8 +23,8 @@ data/*.tar.gz
 data/*.zip
 data/*.gz
 
-# Model artifacts — pkl은 Git LFS 또는 별도 배포
-models/real/lgbm_rul_model.pkl
+# Model artifacts — 학습된 모델 포함 (0.3MB, GitHub 허용)
+# models/real/lgbm_rul_model.pkl  ← 주석 처리: 포함시킴
 
 # Jupyter
 .ipynb_checkpoints/
